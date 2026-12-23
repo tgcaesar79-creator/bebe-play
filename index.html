@@ -177,7 +177,22 @@ const TOPICS=[
      ['🚌','Beep beep!','Beep beep! Hello, bus!','빵빵! 안녕, 버스야!','drive'],
      ['🚒','Wee-oo, wee-oo!','Wee-oo! Go, fire truck!','삐뽀삐뽀! 소방차 출동!','shake'],
      ['✈️','Zoom!','Zoom! Up, up, up!','슝! 위로, 위로!','fly'],
-     ['🚲','Ding-ding!','Ding-ding! Bye-bye, bike!','따르릉! 자전거야, 잘 가!','drive']],
+     ['🚲','Ding-ding!','Ding-ding! Bye-bye, bike!','따르릉! 자전거야, 잘 가!','drive'],
+     ['🚗','Vroom!','Vroom, vroom! Red car!','부릉부릉! 빨간 차다!','drive'],
+     ['🚕','Taxi!','Hello, yellow taxi!','안녕, 노란 택시야!','drive'],
+     ['🚓','Police car!','Go, police car!','경찰차, 출동!','drive'],
+     ['🚑','Nee-naw!','Nee-naw! Go, ambulance!','삐용삐용! 구급차, 가자!','shake'],
+     ['🚜','Chug chug!','Chug chug! Big tractor!','덜덜덜! 큰 트랙터다!','shake'],
+     ['🚁','Whir, whir!','Whir! Go up, helicopter!','두두두! 헬리콥터야, 올라가!','fly'],
+     ['🚀','Three, two, one!','Three, two, one! Go, rocket!','셋, 둘, 하나! 로켓 발사!','fly'],
+     ['⛵','Sail, sail!','Sail, sail! Little boat!','둥실둥실! 작은 배다!','drive'],
+     ['🚢','Toot toot!','Toot toot! Big ship!','뿌뿌! 큰 배다!','drive'],
+     ['🚦','Green light!','Green light! Go, go!','초록불! 가자, 가자!','big'],
+     ['🚚','Big truck!','Big truck! So strong!','큰 트럭! 힘이 세다!','drive'],
+     ['🛴','Zip, zip!','Zip, zip! Fast scooter!','쌩쌩! 빠른 킥보드!','drive'],
+     ['🚇','Subway!','Subway! Here it comes!','지하철! 이제 온다!','drive'],
+     ['🎫','Ticket, please!','Ticket, please! Thank you!','표 주세요! 고맙습니다!','hop'],
+     ['👋','Bye-bye!','Bye-bye! See you soon!','잘 가! 또 만나!','shake']],
  L2:[['Train or bus?','기차 탈까, 버스 탈까?',o('🚂','train','Train! Choo-choo!','기차! 칙칙폭폭!','train,트레인,추추,기차,칙칙','drive'),o('🚌','bus','Bus! Beep beep!','버스! 빵빵!','bus,버스,뻐스,빵빵','drive')],
      ['Fast or slow?','빨리 갈까, 천천히 갈까?',o('🐇','fast','Fast! Zoom, zoom!','빨리! 슝슝!','fast,패스트,빨리,빠르','hop'),o('🐢','slow','Slow. Nice and slow.','천천히, 아주 천천히.','slow,슬로,천천히,느리','big')],
      ['Beach or park?','바다 갈까, 공원 갈까?',o('🏖️','beach','The beach! Splash!','바다다! 첨벙!','beach,비치,바다,물놀이','hop'),o('🎠','park','The park! Whee!','공원이다! 야호!','park,파크,공원,놀이터,놀이공원','spin')]],
@@ -189,7 +204,22 @@ const TOPICS=[
      ['🍦','Brrr, cold!','Brrr! Cold ice cream!','으, 차가워! 아이스크림!','shake'],
      ['🍪','Crunch crunch!','Crunch crunch! Cookie!','바삭바삭! 쿠키다!','shake'],
      ['🍋','Ooh, sour!','Ooh! Sour lemon!','으, 셔! 레몬이야!','shake'],
-     ['🥛','Gulp gulp!','Gulp gulp! All gone!','꿀꺽꿀꺽! 다 마셨다!','big']],
+     ['🥛','Gulp gulp!','Gulp gulp! All gone!','꿀꺽꿀꺽! 다 마셨다!','big'],
+     ['🍎','Apple!','Red apple! Crunch!','빨간 사과! 아삭!','hop'],
+     ['🍌','Banana!','Yellow banana! Yum!','노란 바나나! 냠냠!','hop'],
+     ['🍇','Grapes!','Grapes! One, two, three!','포도! 하나, 둘, 셋!','hop'],
+     ['🍊','Orange!','Sweet orange! Squeeze!','달콤한 오렌지! 쭈욱!','spin'],
+     ['🍉','Watermelon!','Big watermelon! Slurp!','큰 수박! 후루룩!','big'],
+     ['🥕','Carrot!','Crunchy carrot! Yum!','아삭한 당근! 냠!','shake'],
+     ['🍞','Bread!','Warm bread! Mmm!','따뜻한 빵! 음!','big'],
+     ['🥚','Egg!','Egg! Crack, crack!','달걀! 톡톡!','shake'],
+     ['🧀','Cheese!','Yummy cheese! Smile!','맛있는 치즈! 웃어 봐!','hop'],
+     ['🍚','Rice!','Hot rice! Blow, blow!','뜨거운 밥! 후후!','big'],
+     ['🍕','Pizza!','Pizza! One slice, please!','피자! 한 조각 주세요!','spin'],
+     ['🍫','Chocolate!','Sweet, sweet chocolate!','달콤달콤 초콜릿!','hop'],
+     ['💧','Water, please!','Water, please! Thank you!','물 주세요! 고마워요!','hop'],
+     ['🍽️','I am hungry!','I am hungry! Let us eat!','배고파! 우리 먹자!','shake'],
+     ['😋','So yummy!','So yummy! More, please!','정말 맛있어! 더 주세요!','big']],
  L2:[['Apple or banana?','사과 먹을까, 바나나 먹을까?',o('🍎','apple','Apple! Crunch!','사과! 아삭!','apple,애플,사과','hop'),o('🍌','banana','Banana! Yum!','바나나! 냠냠!','banana,버내너,버내나,바나나','hop')],
      ['Pizza or noodles?','피자 먹을까, 국수 먹을까?',o('🍕','pizza','Pizza! So yummy!','피자! 정말 맛있다!','pizza,피자,핏자','spin'),o('🍜','noodles','Noodles! Slurp!','국수! 후루룩!','noodle,noodles,누들,국수,라면,면','shake')],
      ['Cake or ice cream?','케이크 줄까, 아이스크림 줄까?',o('🍰','cake','Cake! Happy, happy!','케이크! 신난다!','cake,케이크,케익','big'),o('🍦','ice cream','Ice cream! Brrr!','아이스크림! 앗, 차가워!','ice cream,icecream,아이스크림,아이스','shake')]],
@@ -201,7 +231,22 @@ const TOPICS=[
      ['🦕','Hello, dino!','Hello, dino! So tall!','안녕, 공룡아! 정말 크다!','big'],
      ['🥚','Knock knock!','Knock knock! Hello, egg!','똑똑! 안녕, 알아!','shake'],
      ['👣','Stomp stomp!','Stomp stomp! Big feet!','쿵쿵! 발이 크다!','hop'],
-     ['🌋','Boom!','Boom! Run, dino, run!','펑! 공룡아, 뛰어!','big']],
+     ['🌋','Boom!','Boom! Run, dino, run!','펑! 공룡아, 뛰어!','big'],
+     ['🦕','Long neck!','Long neck! So long!','긴 목! 정말 길다!','big'],
+     ['🦖','Big teeth!','Big teeth! Chomp!','큰 이빨! 앙!','shake'],
+     ['🌿','Munch munch!','Munch munch! Yummy leaves!','냠냠! 맛있는 나뭇잎!','shake'],
+     ['🍖','Chomp chomp!','Chomp chomp! Yummy meat!','와구와구! 맛있는 고기!','shake'],
+     ['🐣','Crack, crack!','Crack, crack! Hello, baby!','톡톡! 안녕, 아기야!','shake'],
+     ['😴','Shh, sleeping!','Shh! Dino is sleeping!','쉿! 공룡이 자고 있어!','big'],
+     ['💨','Run, run!','Run, run! So fast!','달려, 달려! 정말 빠르다!','drive'],
+     ['🦴','Dig, dig!','Dig, dig! A big bone!','파자, 파자! 큰 뼈다!','shake'],
+     ['🌴','Tall tree!','Tall tree! Reach up!','높은 나무! 손을 뻗어!','big'],
+     ['💦','Splash!','Splash! Dino bath!','첨벙! 공룡 목욕이다!','hop'],
+     ['⛰️','Climb, climb!','Climb, climb! Big mountain!','올라가자! 큰 산이다!','big'],
+     ['🌙','Good night, dino!','Good night, dino! Sweet dreams!','잘 자, 공룡아! 좋은 꿈 꿔!','big'],
+     ['🦎','Swish, swish!','Swish, swish! Long tail!','휙휙! 긴 꼬리다!','shake'],
+     ['😮','So big!','So big! Wow, dino!','정말 크다! 우와, 공룡이다!','big'],
+     ['🤝','Hi, friend!','Hi, friend! Let us play!','안녕, 친구야! 같이 놀자!','hop']],
  L2:[['Big dino or baby dino?','큰 공룡, 아기 공룡?',o('🦖','big dino','Big dino! Roar!','큰 공룡! 크앙!','big,빅,티라노,큰','shake'),o('🥚','baby dino','Baby dino! So cute!','아기 공룡! 귀여워!','baby,베이비,아기,애기,작은','hop')],
      ['Stomp or run?','쿵쿵 걸을까, 달릴까?',o('👣','stomp','Stomp, stomp, stomp!','쿵, 쿵, 쿵!','stomp,스톰프,쿵쿵,걸어,걷','hop'),o('💨','run','Run, run, run!','달려, 달려!','run,런,달리,달려,뛰어,뛰자,뛸','drive')],
      ['Leaves or meat?','나뭇잎 줄까, 고기 줄까?',o('🌿','leaves','Leaves! Munch, munch!','나뭇잎! 냠냠!','leaves,leaf,리브스,리프,나뭇잎,풀,잎','shake'),o('🍖','meat','Meat! Chomp, chomp!','고기! 와구와구!','meat,미트,고기','shake')]],
@@ -213,7 +258,22 @@ const TOPICS=[
      ['🐱','Meow!','Meow! Soft kitty!','야옹! 보들보들 고양이!','big'],
      ['🐸','Hop, hop!','Hop, hop! Go, frog!','폴짝폴짝! 개구리야, 가자!','hop'],
      ['🐷','Oink oink!','Oink oink! Muddy pig!','꿀꿀! 진흙투성이 돼지!','shake'],
-     ['🐥','Tweet tweet!','Tweet tweet! Fly, birdie!','짹짹! 날아라, 새야!','fly']],
+     ['🐥','Tweet tweet!','Tweet tweet! Fly, birdie!','짹짹! 날아라, 새야!','fly'],
+     ['🐮','Moo!','Moo! Hello, cow!','음매! 안녕, 소야!','big'],
+     ['🐑','Baa baa!','Baa baa! Fluffy sheep!','매애! 폭신폭신 양이다!','hop'],
+     ['🦆','Quack quack!','Quack quack! Swim, duck!','꽥꽥! 오리야, 헤엄쳐!','hop'],
+     ['🐴','Neigh!','Neigh! Run, horse!','히힝! 말아, 달려!','drive'],
+     ['🐵','Ooh-ooh, ah-ah!','Ooh-ooh, ah-ah! Silly monkey!','우끼끼! 장난꾸러기 원숭이!','hop'],
+     ['🐘','Elephant!','Big, big elephant!','크고 큰 코끼리!','big'],
+     ['🦒','Giraffe!','Tall, tall giraffe!','키가 큰 기린!','big'],
+     ['🐯','Grrr!','Grrr! Strong tiger!','어흥! 힘센 호랑이!','shake'],
+     ['🐍','Hiss!','Hiss! Long snake!','스르륵! 긴 뱀이다!','shake'],
+     ['🐝','Buzz buzz!','Buzz buzz! Busy bee!','윙윙! 바쁜 꿀벌!','fly'],
+     ['🐧','Waddle, waddle!','Waddle, waddle! Cute penguin!','뒤뚱뒤뚱! 귀여운 펭귄!','shake'],
+     ['🐟','Swim, swim!','Swim, swim! Little fish!','헤엄헤엄! 작은 물고기!','drive'],
+     ['🐰','Bunny!','Soft bunny! Hop!','보들보들 토끼! 깡충!','hop'],
+     ['🦉','Hoo hoo!','Hoo hoo! Night owl!','부엉부엉! 밤 부엉이!','big'],
+     ['🐢','Slow, slow!','Slow, slow! Hi, turtle!','느릿느릿! 안녕, 거북아!','big']],
  L2:[['Puppy or kitty?','강아지, 고양이?',o('🐶','puppy','Puppy! Woof woof!','강아지! 멍멍!','puppy,dog,퍼피,도그,강아지,멍멍','hop'),o('🐱','kitty','Kitty! Meow!','고양이! 야옹!','kitty,cat,키티,캣,고양이,야옹','hop')],
      ['Jump or sleep?','뛸까, 잘까?',o('🐰','jump','Jump, jump, jump!','폴짝, 폴짝, 폴짝!','jump,점프,뛰어,뛰자,뛸,폴짝','hop'),o('😴','sleep','Shh. Sleep, sleep.','쉿. 코 자자.','sleep,슬립,자자,잘래,코','big')],
      ['Carrot or fish?','당근 줄까, 생선 줄까?',o('🥕','carrot','Carrot! Crunch, crunch!','당근! 아삭아삭!','carrot,캐럿,당근','shake'),o('🐟','fish','Fish! Yum, yum!','생선! 냠냠!','fish,피시,피쉬,물고기,생선','shake')]],
@@ -225,7 +285,22 @@ const TOPICS=[
      ['☀️','Hello, sun!','Hello, sun! So warm!','안녕, 해님! 따뜻해!','spin'],
      ['🌬️','Whoosh!','Whoosh! Big wind!','휘잉! 바람이 세다!','drive'],
      ['⛄','Brrr!','Brrr! Hi, snowman!','으, 추워! 안녕, 눈사람!','shake'],
-     ['🌈','Wow!','Wow! A rainbow!','우와! 무지개다!','big']],
+     ['🌈','Wow!','Wow! A rainbow!','우와! 무지개다!','big'],
+     ['☁️','Cloud!','White, fluffy cloud!','하얗고 폭신한 구름!','drive'],
+     ['❄️','Snow!','Snow! Soft and white!','눈이다! 부드럽고 하얘!','spin'],
+     ['⚡','Flash!','Flash! Bright lightning!','번쩍! 밝은 번개!','big'],
+     ['⛈️','Rumble, rumble!','Rumble, rumble! Loud thunder!','우르릉! 큰 천둥소리!','shake'],
+     ['☔','Umbrella!','Umbrella up! No rain!','우산을 펴자! 비가 안 맞아!','spin'],
+     ['👢','Jump, jump!','Jump, jump! Big puddle!','폴짝폴짝! 큰 물웅덩이!','hop'],
+     ['🌙','Hello, moon!','Hello, moon! Good night!','안녕, 달님! 잘 자!','big'],
+     ['⭐','Twinkle, twinkle!','Twinkle, twinkle! Little star!','반짝반짝! 작은 별!','spin'],
+     ['🥵','So hot!','So hot! Fan, fan!','더워! 부채질하자!','shake'],
+     ['🥶','So cold!','So cold! Hug me!','추워! 안아 줘!','shake'],
+     ['🌸','Spring!','Spring! Pretty flowers!','봄이다! 예쁜 꽃!','spin'],
+     ['🍂','Crunchy leaves!','Crunchy leaves! Step, step!','바스락 나뭇잎! 밟아 보자!','shake'],
+     ['🪁','Fly, kite!','Fly, kite! Up high!','날아라, 연아! 높이!','fly'],
+     ['🌊','Big wave!','Big wave! Whoosh!','큰 파도! 쏴아!','drive'],
+     ['🌅','Good morning!','Good morning, sun!','좋은 아침, 해님!','big']],
  L2:[['Rain or snow?','비 올까, 눈 올까?',o('🌧️','rain','Rain! Drip, drop!','비다! 똑똑!','rain,레인,비가,비와,비 와,=비','shake'),o('❄️','snow','Snow! So white!','눈이다! 새하얘!','snow,스노우,스노,눈이,눈와,눈 와,=눈','spin')],
      ['Boots or a hat?','장화 신을까, 모자 쓸까?',o('👢','boots','Boots! Splash, splash!','장화! 첨벙첨벙!','boots,boot,부츠,장화,신발','hop'),o('🧢','hat','A hat! Looking good!','모자! 멋진데!','hat,cap,햇,모자','hop')],
      ['Sun or moon?','해님, 달님?',o('☀️','sun','Sun! Good morning!','해님! 좋은 아침!','sun,썬,해님,해가,태양,=해','spin'),o('🌙','moon','Moon! Good night!','달님! 잘 자!','moon,문,달님,달이,=달','big')]],
@@ -237,18 +312,141 @@ const TOPICS=[
      ['🛁','Splish splash!','Splish splash! Bath time!','첨벙첨벙! 목욕하자!','shake'],
      ['🪥','Brush, brush!','Brush, brush! Clean teeth!','치카치카! 이가 깨끗해!','shake'],
      ['🎈','Up, up!','Up, up! Bye, balloon!','위로, 위로! 잘 가, 풍선아!','fly'],
-     ['🛏️','Night-night!','Night-night! Sweet dreams!','잘 자! 좋은 꿈 꿔!','big']],
+     ['🛏️','Night-night!','Night-night! Sweet dreams!','잘 자! 좋은 꿈 꿔!','big'],
+     ['🚪','Ding-dong!','Ding-dong! Who is it?','딩동! 누구세요?','shake'],
+     ['📞','Ring ring!','Ring ring! Hello?','따르릉! 여보세요?','shake'],
+     ['👩','Mommy!','Mommy! I love you!','엄마! 사랑해요!','hop'],
+     ['👨','Daddy!','Daddy! Big hug!','아빠! 꼭 안아 줘요!','hop'],
+     ['👶','Baby!','Baby! So little!','아기다! 정말 작아!','big'],
+     ['📚','Read, read!','Read, read! Fun book!','읽자, 읽자! 재미있는 책!','hop'],
+     ['🧱','Up and up!','Up and up! Tall blocks!','높이 높이! 블록이 높다!','big'],
+     ['🧼','Wash, wash!','Wash, wash! Clean hands!','뽀득뽀득! 깨끗한 손!','shake'],
+     ['🚽','Flush!','Flush! Bye, pee-pee!','쏴아! 쉬야, 잘 가!','spin'],
+     ['💡','Light on!','Light on! So bright!','불 켜자! 정말 밝다!','big'],
+     ['⏰','Wake up!','Wake up! Good morning!','일어나! 좋은 아침!','shake'],
+     ['🧹','Sweep, sweep!','Sweep, sweep! So clean!','쓱싹쓱싹! 깨끗하다!','shake'],
+     ['🎁','Open, open!','Open, open! A present!','열어 보자! 선물이다!','hop'],
+     ['🙏','Thank you!','Thank you! You are kind!','고마워! 너는 다정해!','big'],
+     ['🥺','Sorry!','Sorry! It is okay!','미안해! 괜찮아!','shake']],
  L2:[['Blocks or books?','블록 할까, 책 볼까?',o('🧱','blocks','Blocks! Up, up, up!','블록! 높이, 높이!','block,blocks,블록,블럭,레고','hop'),o('📚','books','Books! Read to me!','책! 나한테 읽어 줘!','book,books,북,책','hop')],
      ['Dance or sing?','춤출까, 노래할까?',o('💃','dance','Dance, dance, dance!','춤추자, 춤추자!','dance,댄스,춤','spin'),o('🎤','sing','La la la! I love singing!','랄랄라! 노래가 좋아!','sing,싱,노래,song','hop')],
      ['Hug or high five?','안아 줄까, 하이파이브 할까?',o('🤗','hug','A big, big hug!','아주아주 크게 꼬옥!','hug,허그,안아,꼬옥','big'),o('🖐️','high five','High five! Yay!','하이파이브! 야호!','high,five,하이,파이브,손','shake')]],
  L3:[['🧸','Who is this?','얘는 누구지?',o('🧸','teddy bear','A soft teddy bear!','보들보들한 곰 인형이네!','teddy,bear,테디,베어,곰,인형','hop'),'What does teddy want?','곰 인형이 뭘 하고 싶을까?',o('🥛','milk','Teddy wants some milk!','곰 인형이 우유를 마시고 싶대!','milk,밀크,우유','big'),o('🤗','hug','Teddy wants a hug!','곰 인형이 안아 달래!','hug,허그,안아','big')],
      ['🛁','What time is it?','무슨 시간일까?',o('🛁','bath','It is bath time!','목욕 시간이네!','bath,배스,목욕,씻어,씻자,씻는','shake'),'Who is in the bath?','욕조에 누가 있을까?',o('🦆','duck','A duck is in the bath!','욕조에 오리가 있네!','duck,덕,오리,꽥','hop'),o('🐳','whale','A whale is in the bath!','욕조에 고래가 있네!','whale,웨일,고래','hop')],
-     ['📚','What are these?','이건 뭐지?',o('📚','books','So many books!','책이 정말 많네!','book,books,북,책','hop'),'What is the book about?','무슨 책일까?',o('🚂','train','A book about a train!','기차 책이네!','train,트레인,기차,칙칙','drive'),o('🦖','dinosaur','A book about a dinosaur!','공룡 책이네!','dinosaur,dino,다이노,공룡,티라노','shake')]]}
+     ['📚','What are these?','이건 뭐지?',o('📚','books','So many books!','책이 정말 많네!','book,books,북,책','hop'),'What is the book about?','무슨 책일까?',o('🚂','train','A book about a train!','기차 책이네!','train,트레인,기차,칙칙','drive'),o('🦖','dinosaur','A book about a dinosaur!','공룡 책이네!','dinosaur,dino,다이노,공룡,티라노','shake')]]},
+{id:'body',w:'hands',keys:'hand,hands,body,핸드,핸즈,바디,몸,손,발,손바닥'.split(','),name:'몸',toy:'🖐️',bg:'room',stickers:'🖐️👣👂😀',
+ L1:[['👏','Clap, clap!','Clap, clap! Happy hands!','짝짝! 신나는 손!','shake'],
+     ['👣','Tap, tap!','Tap, tap! Little feet!','톡톡! 작은 발!','hop'],
+     ['👀','Eyes!','Blink, blink! Two eyes!','깜빡깜빡! 눈이 두 개!','big'],
+     ['👃','Nose!','Sniff, sniff! My nose!','킁킁! 내 코!','shake'],
+     ['👄','Mouth!','Open your mouth! Ahh!','입을 벌려 봐! 아!','big'],
+     ['👂','Ears!','Two ears! Listen!','귀가 두 개! 들어 봐!','shake'],
+     ['🦷','Teeth!','White teeth! Smile!','하얀 이! 웃어 봐!','shake'],
+     ['👅','Tongue out!','Tongue out! Bleh!','혀를 쏙! 메롱!','big'],
+     ['🖐️','Five fingers!','Five fingers! Wiggle, wiggle!','손가락 다섯 개! 꼼지락꼼지락!','shake'],
+     ['💪','Strong arms!','Strong arms! Look at me!','힘센 팔! 나 좀 봐!','big'],
+     ['🦵','Kick, kick!','Kick, kick! Strong legs!','뻥뻥! 튼튼한 다리!','shake'],
+     ['🙆','Stretch!','Stretch! Up high!','쭉쭉! 높이!','big'],
+     ['🤧','Achoo!','Achoo! Bless you!','에취! 괜찮아?','shake'],
+     ['😀','Smile!','Smile! Big smile!','웃어 봐! 활짝!','big'],
+     ['😢','Boo-hoo!','Boo-hoo! Are you okay?','엉엉! 괜찮아?','shake'],
+     ['😡','I am mad!','I am mad! Breathe, breathe!','나 화났어! 후, 숨 쉬자!','shake'],
+     ['🥱','So sleepy!','So sleepy! Big yawn!','졸려! 크게 하품!','big'],
+     ['👍','Good job!','Good job! Thumbs up!','잘했어! 엄지 척!','hop'],
+     ['🤫','Shh, quiet!','Shh! Quiet like a mouse!','쉿! 생쥐처럼 조용히!','big'],
+     ['😂','Ha ha ha!','Ha ha ha! So funny!','하하하! 정말 웃겨!','shake']],
+ L2:[['Clap or stomp?','손뼉 칠까, 쿵쿵 걸을까?',o('👏','clap','Clap, clap, clap!','짝, 짝, 짝!','clap,클랩,손뼉,박수,짝짝','shake'),o('👣','stomp','Stomp, stomp! Big feet!','쿵쿵! 큰 발!','stomp,스톰프,쿵쿵,걸어,걷','hop')],
+     ['Happy or sleepy?','신나, 졸려?',o('😀','happy','Happy! Ha ha ha!','신나! 하하하!','happy,해피,신나,신났,좋아,기뻐,행복','hop'),o('🥱','sleepy','Sleepy! Big yawn!','졸려! 크게 하품!','sleepy,sleep,슬리피,졸려,졸리,하품','big')],
+     ['Eyes or ears?','눈, 귀?',o('👀','eyes','Eyes! I see you!','눈! 너 보인다!','eye,eyes,아이즈,눈','big'),o('👂','ears','Ears! I hear you!','귀! 네 소리 들린다!','ear,ears,이어즈,귀','shake')]],
+ L3:[['🖐️','What is this?','이건 뭐지?',o('🖐️','hand','A little hand!','작은 손이네!','hand,hands,핸드,핸즈,손,손바닥','shake'),'What can it do?','손으로 뭘 할까?',o('👋','wave','My hand can wave!','내 손은 인사할 수 있어!','wave,웨이브,흔들,인사,안녕,바이바이','shake'),o('👏','clap','My hand can clap!','내 손은 손뼉을 칠 수 있어!','clap,클랩,손뼉,박수,짝짝','shake')],
+     ['👃','What is this?','이건 뭐지?',o('👃','nose','A cute nose!','귀여운 코네!','nose,노즈,노우즈,코','shake'),'What do you smell?','무슨 냄새가 나?',o('🌸','flower','I smell a flower!','꽃 냄새가 나!','flower,플라워,꽃','spin'),o('🍪','cookie','I smell a cookie!','쿠키 냄새가 나!','cookie,쿠키,과자','hop')],
+     ['👀','Look! What are these?','봐! 이건 뭐지?',o('👀','eyes','Two big eyes!','큰 눈이 두 개네!','eye,eyes,아이즈,눈','big'),'What do you see?','뭐가 보여?',o('🐦','bird','I see a bird!','새가 보여!','bird,버드,새,짹짹','fly'),o('⭐','star','I see a star!','별이 보여!','star,스타,별','spin')]]},
+{id:'color',w:'colors',keys:'color,colors,컬러,칼라,색깔,색칠,색,물감,그림'.split(','),name:'색깔',toy:'🎨',bg:'picnic',stickers:'🎨🖍️❤️⭐',
+ L1:[['🔴','Red!','Red, red! Red ball!','빨강, 빨강! 빨간 공!','hop'],
+     ['🔵','Blue!','Blue, blue! Blue ball!','파랑, 파랑! 파란 공!','hop'],
+     ['🟡','Yellow!','Yellow! Like the sun!','노랑! 해님 같아!','spin'],
+     ['🟢','Green!','Green! Like a frog!','초록! 개구리 같아!','hop'],
+     ['🟠','Orange color!','Orange! Like a carrot!','주황! 당근 같아!','big'],
+     ['🟣','Purple!','Purple! Like grapes!','보라! 포도 같아!','big'],
+     ['🌸','Pink!','Pink! Pretty flower!','분홍! 예쁜 꽃!','spin'],
+     ['🟤','Brown!','Brown! Like a bear!','갈색! 곰 같아!','big'],
+     ['⚫','Black!','Black! Like the night!','검정! 밤 같아!','big'],
+     ['⚪','White!','White! Like snow!','하양! 눈 같아!','big'],
+     ['🌈','So many colors!','So many colors! Rainbow!','색이 정말 많아! 무지개!','big'],
+     ['🖍️','Draw, draw!','Draw, draw! A big line!','그리자, 그리자! 큰 줄!','shake'],
+     ['🖌️','Paint, paint!','Paint, paint! So pretty!','칠하자, 칠하자! 정말 예뻐!','shake'],
+     ['💧','Drip, drip!','Drip, drip! Blue paint!','똑똑! 파란 물감!','shake'],
+     ['✨','Sparkle!','Sparkle, sparkle! So shiny!','반짝반짝! 정말 빛나!','spin'],
+     ['⭕','Circle!','Circle! Round and round!','동그라미! 동글동글!','spin'],
+     ['🔺','Triangle!','Triangle! Pointy, pointy!','세모! 뾰족뾰족!','big'],
+     ['🟦','Square!','Square! Like a box!','네모! 상자 같아!','big'],
+     ['❤️','Heart!','Heart! I love you!','하트! 사랑해!','big'],
+     ['⭐','Star!','Yellow star! Shine!','노란 별! 반짝!','spin']],
+ L2:[['Red or blue?','빨강, 파랑?',o('🔴','red','Red! Red ball!','빨강! 빨간 공!','red,레드,빨간,빨강','hop'),o('🔵','blue','Blue! Blue ball!','파랑! 파란 공!','blue,블루,파란,파랑','hop')],
+     ['Yellow or green?','노랑, 초록?',o('🟡','yellow','Yellow! Hello, sun!','노랑! 안녕, 해님!','yellow,옐로,노란,노랑','spin'),o('🟢','green','Green! Hop, frog!','초록! 뛰어라, 개구리!','green,그린,초록,녹색,연두','hop')],
+     ['Circle or star?','동그라미, 별?',o('⭕','circle','Circle! Round and round!','동그라미! 동글동글!','circle,서클,써클,동그라미,원','spin'),o('⭐','star','Star! Twinkle, twinkle!','별! 반짝반짝!','star,스타,별','spin')]],
+ L3:[['🍎','What color is it?','무슨 색이지?',o('🍎','red','A red apple!','빨간 사과네!','red,레드,빨간,빨강,apple,애플,사과','hop'),'What else is red?','또 뭐가 빨갛지?',o('🚒','fire truck','The fire truck is red!','소방차가 빨갛네!','fire,truck,파이어,트럭,소방차,불자동차','shake'),o('🍓','strawberry','The strawberry is red!','딸기가 빨갛네!','strawberry,스트로베리,딸기','hop')],
+     ['🐸','What color is he?','무슨 색이지?',o('🐸','green','A green frog!','초록 개구리네!','green,그린,초록,녹색,frog,프로그,개구리','hop'),'What does he like?','개구리는 뭘 좋아할까?',o('🍃','leaf','The frog likes the green leaf!','개구리는 초록 잎을 좋아해!','leaf,leaves,리프,나뭇잎,풀,잎','shake'),o('💧','water','The frog likes the blue water!','개구리는 파란 물을 좋아해!','water,워터,물,물놀이','hop')],
+     ['🎨','What is this?','이건 뭐지?',o('🎨','paint','So many paints!','물감이 정말 많네!','paint,paints,color,페인트,컬러,물감,색깔,색칠,그림','big'),'What can we paint?','뭘 그릴까?',o('☀️','sun','Let us paint a yellow sun!','노란 해님을 그리자!','sun,썬,해님,해가,태양,해','spin'),o('🌳','tree','Let us paint a green tree!','초록 나무를 그리자!','tree,트리,나무','shake')]]},
+{id:'wear',w:'clothes',keys:'clothes,shirt,클로즈,셔츠,옷,옷장'.split(','),name:'옷',toy:'👕',bg:'room',stickers:'👕👟🧦👑',
+ L1:[['👕','Shirt!','Shirt on! Pop!','셔츠를 입자! 쏙!','hop'],
+     ['👖','Pants!','Pants up! Zip!','바지를 올리자! 지익!','hop'],
+     ['🧦','Socks!','Two socks! One, two!','양말 두 짝! 하나, 둘!','shake'],
+     ['👟','Shoes!','Shoes on! Let us go!','신발 신자! 가자!','drive'],
+     ['🧢','Hat on!','Hat on! So cool!','모자 쓰자! 멋지다!','hop'],
+     ['🧥','Coat!','Warm coat! Button up!','따뜻한 외투! 단추 잠그자!','big'],
+     ['🧣','Scarf!','Soft scarf! So warm!','부드러운 목도리! 따뜻해!','shake'],
+     ['🧤','Gloves!','Gloves on! Wiggle, wiggle!','장갑 끼자! 꼼지락꼼지락!','shake'],
+     ['👓','Glasses!','Glasses on! I can see!','안경 쓰자! 잘 보인다!','big'],
+     ['🎒','Backpack!','Backpack on! Ready!','가방 메자! 준비 됐어!','hop'],
+     ['👗','Twirl, twirl!','Twirl, twirl! Pretty dress!','빙글빙글! 예쁜 치마!','spin'],
+     ['👑','Crown!','Crown on! Hello, king!','왕관 쓰자! 안녕, 임금님!','big'],
+     ['🩳','Shorts!','Shorts on! Run, run!','반바지 입자! 달려!','drive'],
+     ['🥾','Boots!','Boots on! Stomp!','장화 신자! 쿵!','hop'],
+     ['🦸','Cape on!','Cape on! Superhero!','망토 두르자! 영웅이다!','fly'],
+     ['🩱','Swimsuit!','Swimsuit on! Let us swim!','수영복 입자! 헤엄치자!','hop'],
+     ['🧺','Laundry!','Laundry! Smells good!','빨래다! 좋은 냄새!','shake'],
+     ['👔','Tie on!','Tie on! Like Daddy!','넥타이 매자! 아빠처럼!','big'],
+     ['💍','Shiny ring!','Shiny ring! So pretty!','반짝이는 반지! 예쁘다!','spin'],
+     ['😎','Looking good!','Looking good! Ta-da!','멋진데! 짜잔!','big']],
+ L2:[['Hat or crown?','모자 쓸까, 왕관 쓸까?',o('🧢','hat','Hat on! So cool!','모자 쓰자! 멋지다!','hat,cap,햇,모자','hop'),o('👑','crown','Crown on! Hello, king!','왕관 쓰자! 안녕, 임금님!','crown,크라운,왕관,왕','big')],
+     ['Shoes or boots?','신발 신을까, 장화 신을까?',o('👟','shoes','Shoes on! Let us run!','신발 신자! 달리자!','shoe,shoes,슈즈,신발,운동화','drive'),o('🥾','boots','Boots on! Stomp, stomp!','장화 신자! 쿵쿵!','boot,boots,부츠,장화','hop')],
+     ['Hot or cold?','더워, 추워?',o('🥵','hot','Hot! Fan, fan!','더워! 부채질하자!','hot,핫,더워,더운,뜨거,여름','shake'),o('🥶','cold','Cold! Coat on!','추워! 외투 입자!','cold,콜드,추워,추운,차가,겨울','shake')]],
+ L3:[['👟','What are these?','이건 뭐지?',o('👟','shoes','New, fast shoes!','새로 산 빠른 신발이네!','shoe,shoes,슈즈,신발,운동화','drive'),'Where are we going?','우리 어디 갈까?',o('🌳','park','We are going to the park!','우리는 공원에 가!','park,파크,공원,놀이터,나무,숲','hop'),o('🏪','store','We are going to the store!','우리는 가게에 가!','store,스토어,가게,마트,편의점','hop')],
+     ['🧦','What are these?','이건 뭐지?',o('🧦','socks','Two warm socks!','따뜻한 양말 두 짝이네!','sock,socks,삭스,양말','shake'),'Who took a sock?','누가 양말을 가져갔지?',o('🐶','puppy','The puppy took a sock!','강아지가 양말을 가져갔네!','puppy,dog,퍼피,도그,강아지,멍멍','hop'),o('🐱','kitty','The kitty took a sock!','고양이가 양말을 가져갔네!','kitty,cat,키티,캣,고양이,야옹','hop')],
+     ['🧢','What is this?','이건 뭐지?',o('🧢','hat','A cool hat!','멋진 모자네!','hat,cap,햇,모자','hop'),'Who wants the hat?','누가 모자를 쓰고 싶대?',o('🐻','bear','The bear wants the hat!','곰이 모자를 쓰고 싶대!','bear,베어,곰','big'),o('🐰','bunny','The bunny wants the hat!','토끼가 모자를 쓰고 싶대!','bunny,rabbit,버니,래빗,토끼','hop')]]},
+{id:'play',w:'playground',keys:'playground,ball,park,플레이그라운드,놀이터,공원,공놀이,축구,미끄럼,그네,공,볼'.split(','),name:'놀이터',toy:'⚽',bg:'farm',stickers:'⚽🎠🎈🦋',
+ L1:[['⚽','Kick the ball!','Kick the ball! Goal!','공을 차자! 골!','hop'],
+     ['🏀','Bounce, bounce!','Bounce, bounce! Big ball!','통통! 큰 공이다!','hop'],
+     ['🎠','Round and round!','Round and round! Go, horse!','빙글빙글! 말아, 가자!','spin'],
+     ['🎡','Up and down!','Up and down! So high!','올라갔다 내려갔다! 높다!','spin'],
+     ['🎢','Whee!','Whee! So fast!','야호! 정말 빨라!','fly'],
+     ['🏃','Catch me!','Catch me! Run, run!','나 잡아 봐! 뛰어!','drive'],
+     ['🙈','Peekaboo!','Peekaboo! I see you!','까꿍! 너 보인다!','big'],
+     ['🏖️','Dig the sand!','Dig the sand! Sandcastle!','모래를 파자! 모래성이다!','shake'],
+     ['🎈','Big balloon!','Big balloon! Hold it!','큰 풍선! 꼭 잡아!','fly'],
+     ['🤸','Jump high!','Jump high! One, two, three!','높이 뛰자! 하나, 둘, 셋!','hop'],
+     ['🤾','Throw it!','Throw it! Catch it!','던져! 받아!','drive'],
+     ['🧗','Climb up!','Climb up! You can do it!','올라가자! 할 수 있어!','big'],
+     ['🌳','Hide and seek!','Hide and seek! Where are you?','숨바꼭질! 어디 있니?','shake'],
+     ['🏁','Ready, set, go!','Ready, set, go! Zoom!','준비, 출발! 슝!','drive'],
+     ['🐜','Little ant!','Little ant! Hello!','작은 개미야! 안녕!','drive'],
+     ['🦋','Butterfly!','Butterfly! Flutter, flutter!','나비다! 팔랑팔랑!','fly'],
+     ['🌼','Flower!','Pretty flower! Sniff!','예쁜 꽃! 킁킁!','spin'],
+     ['🤲','My turn!','My turn! Your turn!','내 차례! 네 차례!','hop'],
+     ['👫','Play with me!','Play with me! Okay!','나랑 놀자! 좋아!','hop'],
+     ['🏆','I did it!','I did it! Hooray!','내가 해냈어! 만세!','big']],
+ L2:[['Ball or kite?','공놀이 할까, 연 날릴까?',o('⚽','ball','Ball! Kick, kick!','공! 뻥뻥!','ball,볼,공,공놀이,축구','hop'),o('🪁','kite','Kite! Up, up high!','연! 높이, 높이!','kite,카이트,연날리기,연','fly')],
+     ['Run or hide?','뛸까, 숨을까?',o('🏃','run','Run! Catch me!','뛰자! 나 잡아 봐!','run,런,달리,달려,뛰어,뛰자,뛸','drive'),o('🙈','hide','Hide! Peekaboo!','숨자! 까꿍!','hide,하이드,숨어,숨자,숨을,숨바꼭질','big')],
+     ['Ant or butterfly?','개미, 나비?',o('🐜','ant','Ant! So tiny!','개미! 정말 작다!','ant,앤트,개미','drive'),o('🦋','butterfly','Butterfly! Flutter, flutter!','나비! 팔랑팔랑!','butterfly,버터플라이,나비','fly')]],
+ L3:[['⚽','What is that?','저건 뭐지?',o('⚽','ball','A bouncy ball!','통통 튀는 공이네!','ball,볼,공,축구공,축구','hop'),'Who has the ball?','누가 공을 가졌지?',o('🐶','puppy','The puppy has the ball!','강아지가 공을 가졌네!','puppy,dog,퍼피,도그,강아지,멍멍','hop'),o('🐵','monkey','The monkey has the ball!','원숭이가 공을 가졌네!','monkey,몽키,멍키,원숭이','hop')],
+     ['🦋','Look! What is it?','봐! 이건 뭐지?',o('🦋','butterfly','A pretty butterfly!','예쁜 나비네!','butterfly,버터플라이,나비','fly'),'Where is it going?','나비가 어디 갈까?',o('🌼','flower','It is going to the flower!','나비가 꽃으로 가네!','flower,플라워,꽃','spin'),o('🌳','tree','It is going to the tree!','나비가 나무로 가네!','tree,트리,나무,숲','shake')],
+     ['🎡','Wow! What is that?','우와! 저건 뭐지?',o('🎡','wheel','A big, big wheel!','아주 큰 관람차네!','wheel,ferris,휠,관람차,놀이기구,바퀴','spin'),'Who is on the wheel?','누가 타고 있을까?',o('👩','mommy','Mommy is on the wheel!','엄마가 타고 있네!','mommy,mom,마미,엄마','hop'),o('👨','daddy','Daddy is on the wheel!','아빠가 타고 있네!','daddy,dad,대디,아빠','hop')]]}
 ];
 const LEVELS=[['따라 말하기','베베가 “Choo-choo!” 하고 놀면 소리를 흉내 내요.'],['대화하기','“Apple or banana?”에 한 마디로 대답해요.'],['말 늘리기','“Bus!” 하면 베베가 “A big bus!”로 늘려서 이어 가요.']];
 
 /* ===== 알아듣기 ===== */
-const NEG=/싫|말고|아니|안\s?(좋|먹|갈|가|할|해|탈|타|볼|봐|줄)|\b(don ?t|do not|not)\b/;
+const NEG=/싫|말고|아니|(^|\s)안\s?(좋|먹|갈|가|할|해|탈|타|볼|봐|줄)|\b(don ?t|do not|not)\b/;
 /* 한 글자 낱말은 '공'이 '공룡'에, '런'이 '그런데'에 걸리지 않게 낱말 전체(+조사)로만 찾아요. */
 const JOSA='(이|가|을|를|은|는|에|도|로|으로|요|이요|야|이야|랑|이랑|하고|한테|에요|이에요|예요)?';
 function findKey(text,keys){
@@ -282,22 +480,22 @@ function understand(raw,opts){
 /* 놀이를 바꾸는 말. 베베가 쓰는 말(bye 등)과 겹치지 않게 골랐어요. */
 function command(raw){const t=clean(raw);
   if(/그만|스톱|(^|\s)끝(이야|났|낼|내자|\s|$)|\bstop\b/.test(t))return 'quit';
-  if(/안\s?(할래|해)/.test(t))return 'nah';
+  if(/(^|\s)안\s?(할래|해)/.test(t))return 'nah';
   if(/다른\s?거|다른\s?것|딴\s?거|재미\s?없|\bnext\b|넥스트/.test(t))return 'other';
-  if(/(^|\s)또(\s|$)|또\s?(해|하|할)|다시|한\s?번\s?더|\bagain\b|어게인/.test(t))return 'again';
+  if(/(^|\s)또($|\s?(해|하|할|줘))|다시|한\s?번\s?더|\bagain\b|어게인/.test(t))return 'again';
   return null}
 function yesNo(raw){const t=clean(raw);
-  if(/아니|싫|안\s?(해|할)|그만|(^|\s)(노|노노|끝)(\s|$)|\b(no|nope|stop)\b/.test(t))return 'no';
+  if(/아니|싫|(^|\s)안\s?(해|할)|그만|(^|\s)(노|노노|끝)(\s|$)|\b(no|nope|stop)\b/.test(t))return 'no';
   if(/(^|\s)(응|웅|엉|어|네|넹|예|그래|더|또)(\s|$)|좋아|할래|하자|해\s?줘|예스|모어|오케이|\b(yes|yeah|yep|more|ok|okay)\b/.test(t))return 'yes';
   return null}
 
 /* ===== 저장 ===== */
 const KEY='bebe_voice_v2';
 const day=(d=new Date())=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-const DEF={level:1,wait:7,rate:.82,cap:'both',limit:10,voice:'',stickers:[],words:[],days:{}};
+const DEF={level:1,wait:7,rate:.82,cap:'both',limit:10,voice:'',stickers:[],words:[],days:{},seen:{},met:{}};
 let S;
 try{S={...DEF,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{S={...DEF}}
-S.stickers=[...S.stickers];S.words=[...S.words];S.days={...S.days};
+S.stickers=[...S.stickers];S.words=[...S.words];S.days={...S.days};S.seen={...S.seen};S.met={...S.met};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 function dayRec(){const k=day();const d=S.days[k]||(S.days[k]={sec:0,lv:{}});return d}
 function countTurn(answered){const d=dayRec(),l=d.lv[S.level]||(d.lv[S.level]={n:0,ok:0});l.n++;if(answered)l.ok++;save()}
@@ -485,6 +683,13 @@ async function beat3(tok,[e,q,ko,thing,q2,ko2,a,b]){
   wiggle(0,thing.act);await say(tok,thing.say,thing.ko);await wait(500,tok);
   await askTwo(tok,q2,ko2,a,b);
 }
+/* 1단계는 주제마다 20개 가운데 5개씩, 아직 안 나온 말부터 골라요. 다 나오면 처음부터 다시 섞어요. */
+function deal(t){
+  if(S.level>1)return shuffle(t['L'+S.level]);
+  const all=t.L1.map((_,i)=>i),seen=S.seen[t.id]||[];let left=shuffle(all.filter(i=>!seen.includes(i)));
+  if(left.length<5){S.seen[t.id]=[];left=[...left,...shuffle(all.filter(i=>!left.includes(i)))]}
+  return left.slice(0,5).map(i=>t.L1[i])}
+function met(t,beat){const i=t.L1.indexOf(beat);if(i<0)return;S.seen[t.id]=[...new Set([...(S.seen[t.id]||[]),i])];S.met[t.id]=[...new Set([...(S.met[t.id]||[]),i])];save()}
 const shuffle=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
 let on=false,clock=null,cur=null,last='',lock=null;
 function tick(go){clearInterval(clock);if(go)clock=setInterval(()=>{dayRec().sec++;save()},1000)}
@@ -492,7 +697,7 @@ function halt(){run++;[...cancels].forEach(c=>c());ear.end();tick(false);mood(''
 async function awake(){try{lock=await navigator.wakeLock.request('screen')}catch{}}
 function clearStage(){$('props').className='';$('props').innerHTML='';$('gift').hidden=true;caption('')}
 
-/* 주제 고르기: 그림은 두 개만 보여도, 여섯 주제 이름을 모두 알아들어요. */
+/* 주제 고르기: 그림은 두 개만 보여도, 열 주제 이름을 모두 알아들어요. */
 async function chooseTopic(tok){
   let pool=shuffle(TOPICS.filter(t=>t.id!==last));setBg('home');clearStage();showStickers();
   for(let round=0;;round++){
@@ -515,7 +720,7 @@ async function playTopic(tok){
     try{await f(tok,cur.beats[cur.i])}
     catch(e){if(e instanceof Cmd&&e.kind==='again'){await say(tok,'Again! Again!','또 하자!');continue}
       if(e instanceof Cmd&&e.kind==='quit'){if(await allDone(tok))throw e;continue}throw e}
-    cur.i++}
+    met(cur.topic,cur.beats[cur.i]);cur.i++}
   $('props').innerHTML='';
   const st=pickOf([...new Intl.Segmenter().segment(cur.topic.stickers)].map(x=>x.segment));
   S.stickers.push(st);S.stickers=S.stickers.slice(-60);save();
@@ -535,7 +740,7 @@ async function session(){
     if(!cur)await say(tok,'Hi, friend! Let us play!','안녕, 친구야! 같이 놀자!');
     for(;;){
       try{
-        if(!cur){const t=await chooseTopic(tok);cur={topic:t,i:0,beats:shuffle(t['L'+S.level])};last=t.id}
+        if(!cur){const t=await chooseTopic(tok);cur={topic:t,i:0,beats:deal(t)};last=t.id}
         await playTopic(tok);cur=null;
         if(tired())return await finish(tok,'I am sleepy. Night-night! See you!','베베는 졸려. 잘 자! 또 만나!');
         await say(tok,'More?','더 놀까?');
@@ -577,6 +782,7 @@ function fillVoices(){const s=$('sVoice');s.innerHTML='';s.add(new Option('자�
 function drawParent(){
   const d=S.days[day()],l=d&&d.lv[S.level];
   $('today').textContent=`오늘 ${Math.round((d?.sec||0)/60)}분 놀았어요.`+(l?` 지금 단계에서 베베가 ${l.n}번 말을 걸었고, 아이가 ${l.ok}번 대답했어요.`:'');
+  {const n=Object.values(S.met).reduce((x,a)=>x+a.length,0),all=TOPICS.reduce((x,t)=>x+t.L1.length,0);$('today').textContent+=` 따라 말하기의 말 ${all}개 가운데 ${n}개가 나왔어요.`}
   const a=advice(),box=$('advice');box.innerHTML='';
   if(a){const n=S.level+a,v=document.createElement('div');v.className='advice';v.textContent=a>0?`${LEVELS[S.level-1][0]}에 잘 대답한 날이 3일이 되었어요. ${LEVELS[n-1][0]}로 올려 볼까요?`:`요즘 대답이 적어요. ${LEVELS[n-1][0]}로 돌아가 편하게 놀아도 좋아요.`;
     const b=document.createElement('button');b.className='btn';b.style.display='block';b.textContent=`${LEVELS[n-1][0]}로 바꾸기`;b.onclick=()=>{S.level=n;save();drawParent()};v.append(b);box.append(v)}
